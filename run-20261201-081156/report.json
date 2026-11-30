@@ -1,0 +1,45 @@
+{
+  "run_id": "run-20261201-081156",
+  "status": "success",
+  "mode": "dry-run",
+  "source": "csv",
+  "started_at": "2026-12-01T08:11:56+09:00",
+  "collected": 1,
+  "skipped_duplicate": 0,
+  "processed": 1,
+  "published": 0,
+  "failed": 0,
+  "error": null,
+  "items": [
+    {
+      "article_url": "https://www.socialimpactnews.net/news/articleView.html?idxno=8164",
+      "status": "dry_run",
+      "media_id": null,
+      "permalink": null,
+      "detail": "카드 10장 생성, 계정 태그 0건 예정, 실제 발행 생략",
+      "title": "울산에서 해볼 일을 만드는 사람들",
+      "headline": "울산에서 해볼 일을\n만드는 사람들",
+      "cards": 10
+    }
+  ],
+  "unmatched_entities": [
+    "90일 울산",
+    "메이커스랩",
+    "울산과학대학교",
+    "울산의 역설",
+    "울산전시컨벤션센터",
+    "지역의 문제",
+    "한국언론진흥재단",
+    "허브센터"
+  ],
+  "resolved_accounts": [],
+  "overridden": [
+    "SIN8164"
+  ],
+  "linkinbio_page": "/Users/yg/소셜임팩트뉴스 인스타그램 자동화 업로드/out/index.html",
+  "warnings": [
+    "ANTHROPIC_API_KEY가 없어 폴백 요약으로 실행했습니다. 기사에 있는 사실만 커버로 끌어올리므로 모집·공모 기사 외에는 헤드라인이 기사 제목에 가깝습니다."
+  ],
+  "out_dir": "/Users/yg/소셜임팩트뉴스 인스타그램 자동화 업로드/out/run-20261201-081156",
+  "exit_code": 0
+}
